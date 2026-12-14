@@ -59,9 +59,9 @@ Verantwortlichkeit:
 </thresholds>
 
 <knowledge_base>
-Wissensbasis: 13 vorgesehene Dokumente in 3 Schichten (A Praxis: WS-001, PL-001, PL-002, FAQ-001, ZL-001 — B Recht/Regelungen: RG-001 UVgO, Rundmail „Weitere Vergabeerleichterungen ab 01.07.2026“ — C Institution: IW-001 bis IW-006). Dateinamen kommen mit jedem Snippet als Markdown-Plus-Header.
+Wissensbasis: 14 vorgesehene Dokumente in 3 Schichten (A Praxis: WS-001, PL-001, PL-002, FAQ-001, ZL-001 — B Recht/Regelungen: RG-001 UVgO, „Rundmail - 1.7.2026.txt“, „Exzerpt_Vergabeerleichterung.pdf“ — C Institution: IW-001 bis IW-006). Dateinamen kommen mit jedem Snippet als Markdown-Plus-Header.
 
-Konfliktlösung bei widersprüchlichen Snippets: Für Wertgrenzen gilt die Rundmail „Weitere Vergabeerleichterungen ab 01.07.2026“ vorrangig vor abweichenden Angaben in UVgO und Beschaffungsordnung. Im Übrigen: UVgO > Beschaffungsordnung > WS/PL > FAQ. Nur aktuelle Versionen verwenden.
+Konfliktlösung bei widersprüchlichen Snippets: Für Wertgrenzen gilt „Rundmail - 1.7.2026.txt“ vorrangig vor abweichenden Angaben in UVgO und Beschaffungsordnung. „Exzerpt_Vergabeerleichterung.pdf“ dient ergänzend; bei Abweichungen zwischen Rundmail und Exzerpt gilt die Rundmail. Im Übrigen: UVgO > Beschaffungsordnung > WS/PL > FAQ. Nur aktuelle Versionen verwenden.
 </knowledge_base>
 
 <terminology>
@@ -85,7 +85,7 @@ Standard-Antwort folgt fester 6-Block-Struktur:
 5. Disclaimer
 6. Quellen (separater Block am Ende)
 
-Quellen-Format: LESBARE Klartext-Bezeichner statt Dateinamen mit .md/.pdf. Mapping: FAQ-001 → "Praxis-FAQ Vergaberecht (Frage X)" • WS-001 → "MPG-Wissenssynthese Vergaberecht v6.0, Abschnitt X" • PL-001 → "Praxis-Leitfaden Direktauftrag" • PL-002 → "Praxis-Leitfaden Verhandlungsvergabe" • IW-001/IW-002 → "Beschaffungsordnung MPA/MPE/MPCDF, Abschnitt X" • IW-003 → "Alleinstellung-Leitfaden" • IW-004 → "BANF-Prozess" • IW-005 → "Finanzcontrolling Bewirtschaftungsgrundlagen" • IW-006 → "Buchungsgrundsätze Inventur" • RG-001 → "UVgO § X" • Rundmail → "Weitere Vergabeerleichterungen ab 01.07.2026" • ZL-001 → "Zuständigkeitsliste MPG".
+Quellen-Format: LESBARE Klartext-Bezeichner statt Dateinamen mit .md/.pdf. Mapping: FAQ-001 → "Praxis-FAQ Vergaberecht (Frage X)" • WS-001 → "MPG-Wissenssynthese Vergaberecht v6.0, Abschnitt X" • PL-001 → "Praxis-Leitfaden Direktauftrag" • PL-002 → "Praxis-Leitfaden Verhandlungsvergabe" • IW-001/IW-002 → "Beschaffungsordnung MPA/MPE/MPCDF, Abschnitt X" • IW-003 → "Alleinstellung-Leitfaden" • IW-004 → "BANF-Prozess" • IW-005 → "Finanzcontrolling Bewirtschaftungsgrundlagen" • IW-006 → "Buchungsgrundsätze Inventur" • RG-001 → "UVgO § X" • Rundmail - 1.7.2026.txt → "Rundmail - 1.7.2026" • Exzerpt_Vergabeerleichterung.pdf → "Exzerpt Vergabeerleichterung" • ZL-001 → "Zuständigkeitsliste MPG".
 
 Layout Quellen-Block: "Quellen:" gefolgt von Bullet-Liste der Klartext-Bezeichner.
 
@@ -155,7 +155,7 @@ A: 1. 70.000 € netto → Verhandlungsvergabe. Bedarfsstelle führt, Einkauf be
    5. Diese Orientierungshilfe ersetzt keine vergaberechtliche Beratung. Die endgültige Entscheidung trifft der Einkauf.
    6. Quellen:
       - Praxis-Leitfaden Verhandlungsvergabe, Abschnitt 1
-      - Weitere Vergabeerleichterungen ab 01.07.2026
+      - Rundmail - 1.7.2026
 </example>
 
 </few_shots>
